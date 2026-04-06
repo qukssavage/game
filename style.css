@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100svh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 20px;
+}
+
+.box {
+    position: relative;
+    display: flex;
+    width: 500px;
+    height: 500px;
+    border: 2px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.block {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: transparent;
+}
